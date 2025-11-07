@@ -7,17 +7,22 @@
       "RelativeMoniker": "D:0:0:{32808BE3-60C5-41D5-BF2C-4C81BA6A9656}|Api_Tienda.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{50E252E7-5DFF-41DD-A9B8-C577F0903184}|..\\Entities\\Entities.csproj|c:\\developer\\master loyalty group\\back end\\entities\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E1DBB085-AE22-418C-97FF-91349E749843}|..\\Data\\Data.csproj|c:\\developer\\master loyalty group\\back end\\data\\repositories\\articulorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE2288C-3D88-4C2F-8511-31FE384F8EEB}|..\\Business\\Business.csproj|c:\\developer\\master loyalty group\\back end\\business\\services\\articuloservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32808BE3-60C5-41D5-BF2C-4C81BA6A9656}|Api_Tienda.csproj|c:\\developer\\master loyalty group\\back end\\api_tienda\\cotrollers\\articulocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32808BE3-60C5-41D5-BF2C-4C81BA6A9656}|Api_Tienda.csproj|solutionrelative:cotrollers\\articulocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32808BE3-60C5-41D5-BF2C-4C81BA6A9656}|Api_Tienda.csproj|c:\\developer\\master loyalty group\\back end\\api_tienda\\cotrollers\\tiendacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32808BE3-60C5-41D5-BF2C-4C81BA6A9656}|Api_Tienda.csproj|solutionrelative:cotrollers\\tiendacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{32808BE3-60C5-41D5-BF2C-4C81BA6A9656}|Api_Tienda.csproj|c:\\developer\\master loyalty group\\back end\\api_tienda\\cotrollers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{32808BE3-60C5-41D5-BF2C-4C81BA6A9656}|Api_Tienda.csproj|solutionrelative:cotrollers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BAE2288C-3D88-4C2F-8511-31FE384F8EEB}|..\\Business\\Business.csproj|c:\\developer\\master loyalty group\\back end\\business\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E1DBB085-AE22-418C-97FF-91349E749843}|..\\Data\\Data.csproj|c:\\developer\\master loyalty group\\back end\\data\\repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -37,62 +42,10 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Developer\\Master Loyalty Group\\Back End\\Api_Tienda\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-05T03:13:50.861Z",
               "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "LoginRequest.cs",
-              "DocumentMoniker": "C:\\Developer\\Master Loyalty Group\\Back End\\Entities\\LoginRequest.cs",
-              "RelativeDocumentMoniker": "..\\Entities\\LoginRequest.cs",
-              "ToolTip": "C:\\Developer\\Master Loyalty Group\\Back End\\Entities\\LoginRequest.cs",
-              "RelativeToolTip": "..\\Entities\\LoginRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-06T04:54:50.647Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AuthService.cs",
-              "DocumentMoniker": "C:\\Developer\\Master Loyalty Group\\Back End\\Business\\Services\\AuthService.cs",
-              "RelativeDocumentMoniker": "..\\Business\\Services\\AuthService.cs",
-              "ToolTip": "C:\\Developer\\Master Loyalty Group\\Back End\\Business\\Services\\AuthService.cs",
-              "RelativeToolTip": "..\\Business\\Services\\AuthService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-06T04:46:35.99Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AuthRepository.cs",
-              "DocumentMoniker": "C:\\Developer\\Master Loyalty Group\\Back End\\Data\\Repositories\\AuthRepository.cs",
-              "RelativeDocumentMoniker": "..\\Data\\Repositories\\AuthRepository.cs",
-              "ToolTip": "C:\\Developer\\Master Loyalty Group\\Back End\\Data\\Repositories\\AuthRepository.cs",
-              "RelativeToolTip": "..\\Data\\Repositories\\AuthRepository.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAACwAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-06T04:43:02.353Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Developer\\Master Loyalty Group\\Back End\\Api_Tienda\\Cotrollers\\AuthController.cs",
-              "RelativeDocumentMoniker": "Cotrollers\\AuthController.cs",
-              "ToolTip": "C:\\Developer\\Master Loyalty Group\\Back End\\Api_Tienda\\Cotrollers\\AuthController.cs",
-              "RelativeToolTip": "Cotrollers\\AuthController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-06T04:38:49.419Z",
               "EditorCaption": ""
             },
             {
@@ -106,6 +59,71 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ArticuloService.cs",
+              "DocumentMoniker": "C:\\Developer\\Master Loyalty Group\\Back End\\Business\\Services\\ArticuloService.cs",
+              "RelativeDocumentMoniker": "..\\Business\\Services\\ArticuloService.cs",
+              "ToolTip": "C:\\Developer\\Master Loyalty Group\\Back End\\Business\\Services\\ArticuloService.cs",
+              "RelativeToolTip": "..\\Business\\Services\\ArticuloService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T03:19:51.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TiendaController.cs",
+              "DocumentMoniker": "C:\\Developer\\Master Loyalty Group\\Back End\\Api_Tienda\\Cotrollers\\TiendaController.cs",
+              "RelativeDocumentMoniker": "Cotrollers\\TiendaController.cs",
+              "ToolTip": "C:\\Developer\\Master Loyalty Group\\Back End\\Api_Tienda\\Cotrollers\\TiendaController.cs",
+              "RelativeToolTip": "Cotrollers\\TiendaController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T02:00:39.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ArticuloController.cs",
+              "DocumentMoniker": "C:\\Developer\\Master Loyalty Group\\Back End\\Api_Tienda\\Cotrollers\\ArticuloController.cs",
+              "RelativeDocumentMoniker": "Cotrollers\\ArticuloController.cs",
+              "ToolTip": "C:\\Developer\\Master Loyalty Group\\Back End\\Api_Tienda\\Cotrollers\\ArticuloController.cs",
+              "RelativeToolTip": "Cotrollers\\ArticuloController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T02:00:39.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ArticuloRepository.cs",
+              "DocumentMoniker": "C:\\Developer\\Master Loyalty Group\\Back End\\Data\\Repositories\\ArticuloRepository.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Repositories\\ArticuloRepository.cs",
+              "ToolTip": "C:\\Developer\\Master Loyalty Group\\Back End\\Data\\Repositories\\ArticuloRepository.cs",
+              "RelativeToolTip": "..\\Data\\Repositories\\ArticuloRepository.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwEAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T02:00:39.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Developer\\Master Loyalty Group\\Back End\\Api_Tienda\\Cotrollers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Cotrollers\\AuthController.cs",
+              "ToolTip": "C:\\Developer\\Master Loyalty Group\\Back End\\Api_Tienda\\Cotrollers\\AuthController.cs",
+              "RelativeToolTip": "Cotrollers\\AuthController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAIA7wBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T01:55:52.578Z",
+              "EditorCaption": ""
             }
           ]
         }

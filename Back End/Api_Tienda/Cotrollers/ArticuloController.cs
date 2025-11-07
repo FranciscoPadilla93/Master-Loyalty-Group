@@ -22,6 +22,7 @@ namespace ApiTienda.Controllers
             return Ok(art);
         }
 
+
         [HttpPost]
         public async Task<IActionResult> Create([FromBody] Articulo articulo)
         {
@@ -46,5 +47,13 @@ namespace ApiTienda.Controllers
             if (success) return Ok(new { success, message });
             return BadRequest(new { success, message });
         }
+
+        [HttpGet("GetByTienda/{idTienda}")]
+        public async Task<IActionResult> GetByTienda(int idTienda)
+        {
+            var articulos = await _service.GetByTiendaAsync(idTienda);
+            return Ok(articulos);
+        }
+
     }
 }

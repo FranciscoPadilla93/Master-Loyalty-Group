@@ -991,3 +991,22 @@ BEGIN
       AND Estatus = 1; -- opcional si tienes campo activo/inactivo
 END
 GO
+
+CREATE PROCEDURE stp_Get_ArticulosByTienda
+    @IdTienda INT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT 
+        IdArticulo,
+        IdTienda,
+        Codigo,
+        Descripcion,
+        Precio,
+        Stock,
+        Estatus
+    FROM Articulo
+    WHERE IdTienda = @IdTienda;
+END
+GO

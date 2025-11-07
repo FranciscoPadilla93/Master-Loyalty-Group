@@ -13,3 +13,4 @@ C:\Developer\Master Loyalty Group\Back End\Data\obj\Debug\net8.0\Data.dll
 C:\Developer\Master Loyalty Group\Back End\Data\obj\Debug\net8.0\refint\Data.dll
 C:\Developer\Master Loyalty Group\Back End\Data\obj\Debug\net8.0\Data.pdb
 C:\Developer\Master Loyalty Group\Back End\Data\obj\Debug\net8.0\ref\Data.dll
+C:\Developer\Master Loyalty Group\Back End\Data\obj\Debug\net8.0\Data.sourcelink.json

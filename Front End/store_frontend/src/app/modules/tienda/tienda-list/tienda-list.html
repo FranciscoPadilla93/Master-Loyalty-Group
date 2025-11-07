@@ -1,0 +1,22 @@
+<div class="tienda-container">
+  <h2>Tiendas disponibles</h2>
+
+  <ul class="tienda-list">
+  <li *ngFor="let tienda of tiendas" class="tienda-item">
+    <button (click)="verArticulos(tienda.idTienda)" class="btn-tienda">
+      🏬 {{ tienda.nombre }}
+    </button>
+    <p class="direccion">📍 {{ tienda.direccion }}</p>
+  </li>
+</ul>
+
+
+  <div *ngIf="articulos.length > 0" class="articulos-container">
+    <h3>Artículos</h3>
+    <div class="articulo-card" *ngFor="let art of articulos">
+      <p><strong>{{ art.descripcion }}</strong></p>
+      <p>Precio: {{ art.precio | currency }}</p>
+      <button (click)="agregarAlCarrito(art.idArticulo)">Agregar al carrito</button>
+    </div>
+  </div>
+</div>

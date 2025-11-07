@@ -33,6 +33,7 @@ namespace Api_Tienda.Cotrollers
             return Ok(tienda);
         }
 
+
         // POST: api/Tienda
         [HttpPost]
         public async Task<IActionResult> Create([FromBody] Tienda tienda)

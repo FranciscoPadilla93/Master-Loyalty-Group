@@ -1,0 +1,35 @@
+<div class="carrito-container" *ngIf="carrito; else sinCarrito">
+  <h2>Carrito del Cliente {{ idCliente }}</h2>
+
+  <table *ngIf="carrito.detalles?.length > 0">
+    <thead>
+      <tr>
+        <th>Artículo</th>
+        <th>Cantidad</th>
+        <th>Precio Unitario</th>
+        <th>Subtotal</th>
+        <th>Acción</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of carrito.detalles">
+        <td>{{ item.articuloNombre }}</td>
+        <td>{{ item.cantidad }}</td>
+        <td>{{ item.precioUnitario | currency:'MXN' }}</td>
+        <td>{{ item.subtotal | currency:'MXN' }}</td>
+        <td>
+          <button (click)="eliminarArticulo(item.idCarrito, item.idArticulo)">❌</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="total" *ngIf="carrito.total > 0">
+    <h3>Total: {{ carrito.total | currency:'MXN' }}</h3>
+    <button (click)="vaciarCarrito(carrito.idCarrito)">Vaciar Carrito</button>
+  </div>
+</div>
+
+<ng-template #sinCarrito>
+  <p>No hay artículos en el carrito.</p>
+</ng-template>

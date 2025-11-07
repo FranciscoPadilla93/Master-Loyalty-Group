@@ -16,7 +16,6 @@ namespace Api_Tienda.Cotrollers
             _carritoService = carritoService;
         }
 
-        // ✅ 1. Obtener carrito con detalle por cliente
         [HttpGet("GetByCliente/{idCliente}")]
         public async Task<IActionResult> GetByCliente(int idCliente)
         {
@@ -35,7 +34,6 @@ namespace Api_Tienda.Cotrollers
             }
         }
 
-        // ✅ 2. Agregar artículo al carrito
         [HttpPost("AgregarArticulo")]
         public async Task<IActionResult> AgregarArticulo([FromBody] CarritoDetalle request)
         {
@@ -50,7 +48,6 @@ namespace Api_Tienda.Cotrollers
                 return BadRequest(new { success, message });
         }
 
-        // ✅ 3. Eliminar artículo del carrito
         [HttpDelete("EliminarArticulo/{idCarrito}/{idArticulo}")]
         public async Task<IActionResult> EliminarArticulo(int idCarrito, int idArticulo)
         {
@@ -65,7 +62,6 @@ namespace Api_Tienda.Cotrollers
             }
         }
 
-        // ✅ 4. Eliminar carrito completo
         [HttpDelete("EliminarCarrito/{idCarrito}")]
         public async Task<IActionResult> EliminarCarrito(int idCarrito)
         {

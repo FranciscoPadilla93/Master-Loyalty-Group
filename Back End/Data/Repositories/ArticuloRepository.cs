@@ -135,5 +135,37 @@ namespace Data.Repositories
 
             return (success, message);
         }
+
+        public async Task<IEnumerable<Articulo>> GetByTiendaAsync(int idTienda)
+        {
+            var list = new List<Articulo>();
+            using var con = _connection.GetConnection();
+            using var cmd = new SqlCommand("stp_Get_ArticulosByTienda", con)
+            {
+                CommandType = CommandType.StoredProcedure
+            };
+
+            cmd.Parameters.AddWithValue("@IdTienda", idTienda);
+
+            await con.OpenAsync();
+            using var reader = await cmd.ExecuteReaderAsync();
+
+            while (await reader.ReadAsync())
+            {
+                list.Add(new Articulo
+                {
+                    IdArticulo = Convert.ToInt32(reader["IdArticulo"]),
+                    IdTienda = Convert.ToInt32(reader["IdTienda"]),
+                    Codigo = reader["Codigo"]?.ToString() ?? string.Empty,
+                    Descripcion = reader["Descripcion"]?.ToString() ?? string.Empty,
+                    Precio = Convert.ToDecimal(reader["Precio"]),
+                    Stock = Convert.ToInt32(reader["Stock"]),
+                    Estatus = Convert.ToBoolean(reader["Estatus"])
+                });
+            }
+
+            return list;
+        }
+
     }
 }

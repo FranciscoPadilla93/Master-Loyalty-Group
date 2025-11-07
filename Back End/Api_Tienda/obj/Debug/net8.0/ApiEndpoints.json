@@ -79,6 +79,22 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "ApiTienda.Controllers.ArticuloController",
+    "Method": "GetByTienda",
+    "RelativePath": "api/Articulo/GetByTienda/{idTienda}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idTienda",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "Api_Tienda.Cotrollers.AuthController",
     "Method": "Login",
     "RelativePath": "api/Auth/login",

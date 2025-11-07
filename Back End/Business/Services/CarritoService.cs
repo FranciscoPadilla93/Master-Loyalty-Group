@@ -17,25 +17,20 @@ namespace Business.Services
             _carritoRepository = carritoRepository;
         }
 
-        // ✅ Agregar artículo al carrito
         public async Task<(bool Success, string Message)> AgregarArticuloAsync(int idCliente, int idArticulo, int cantidad)
         {
             return await _carritoRepository.AgregarArticuloAsync(idCliente, idArticulo, cantidad);
         }
 
-        // ✅ Eliminar artículo del carrito
         public async Task<(bool Success, string Message)> EliminarArticuloAsync(int idCarrito, int idArticulo)
         {
             return await _carritoRepository.EliminarArticuloAsync(idCarrito, idArticulo);
         }
 
-        // ✅ Eliminar carrito completo
         public async Task<(bool Success, string Message)> EliminarCarritoAsync(int idCarrito)
         {
             return await _carritoRepository.EliminarCarritoAsync(idCarrito);
         }
-
-        // ✅ Obtener carrito por cliente
         public async Task<Carrito?> ObtenerCarritoPorClienteAsync(int idCliente)
         {
             return await _carritoRepository.ObtenerCarritoPorClienteAsync(idCliente);

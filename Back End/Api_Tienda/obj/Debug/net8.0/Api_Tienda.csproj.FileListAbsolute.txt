@@ -45,3 +45,4 @@ C:\Developer\Master Loyalty Group\Back End\Api_Tienda\obj\Debug\net8.0\refint\Ap
 C:\Developer\Master Loyalty Group\Back End\Api_Tienda\obj\Debug\net8.0\Api_Tienda.pdb
 C:\Developer\Master Loyalty Group\Back End\Api_Tienda\obj\Debug\net8.0\Api_Tienda.genruntimeconfig.cache
 C:\Developer\Master Loyalty Group\Back End\Api_Tienda\obj\Debug\net8.0\ref\Api_Tienda.dll
+C:\Developer\Master Loyalty Group\Back End\Api_Tienda\obj\Debug\net8.0\Api_Tienda.sourcelink.json
